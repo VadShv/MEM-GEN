@@ -1,0 +1,13 @@
+{
+  "routine_stream": {
+    "cache_hit_rate": 0.686,
+    "hits": 205,
+    "steps": 299
+  },
+  "novel_stream": {
+    "cache_hit_rate": 0.08,
+    "hits": 24,
+    "steps": 299
+  },
+  "gap": 0.605
+}

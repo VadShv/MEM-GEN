@@ -1,0 +1,28 @@
+{
+  "model": "distilgpt2",
+  "n_layer": 6,
+  "k_blocks_earlyexit": 2,
+  "recall_sim_threshold": 0.85,
+  "streams": {
+    "routine": {
+      "n_tokens": 136,
+      "cache_hit_rate": 0.382,
+      "compute_saved_frac": 0.255,
+      "next_token_acc_delta": 0.676,
+      "next_token_acc_full": 0.89,
+      "fidelity_vs_full": 0.735,
+      "cache_hit_precision_vs_full": 0.365,
+      "cache_hits": 52
+    },
+    "diverse": {
+      "n_tokens": 65,
+      "cache_hit_rate": 0.015,
+      "compute_saved_frac": 0.01,
+      "next_token_acc_delta": 0.292,
+      "next_token_acc_full": 0.292,
+      "fidelity_vs_full": 0.877,
+      "cache_hit_precision_vs_full": 0.0,
+      "cache_hits": 1
+    }
+  }
+}

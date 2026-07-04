@@ -1,0 +1,45 @@
+{
+  "config": {
+    "novelty_threshold": 0.9,
+    "confidence_alpha": 0.75,
+    "n_slots": 64,
+    "hebb_lr": 0.1,
+    "ewc_lambda": 0.05
+  },
+  "routine_text": {
+    "n_new": 120,
+    "cache_hits": 50,
+    "cache_hit_rate": 0.417,
+    "cache_hit_fidelity_vs_base": 1.0,
+    "avg_confidence": 0.605,
+    "avg_delta_norm_on_miss": 19.149,
+    "wall_time_s": 0.311,
+    "episodic": {
+      "filled_slots": 63,
+      "mean_importance": 2.2333266735076904
+    },
+    "semantic": {
+      "W_norm": 4.803455829620361,
+      "W_star_norm": 2.7698047161102295,
+      "consolidations": 2
+    }
+  },
+  "novel_text": {
+    "n_new": 120,
+    "cache_hits": 51,
+    "cache_hit_rate": 0.425,
+    "cache_hit_fidelity_vs_base": 1.0,
+    "avg_confidence": 0.608,
+    "avg_delta_norm_on_miss": 18.785,
+    "wall_time_s": 0.275,
+    "episodic": {
+      "filled_slots": 64,
+      "mean_importance": 2.1950411796569824
+    },
+    "semantic": {
+      "W_norm": 5.284748554229736,
+      "W_star_norm": 2.6904144287109375,
+      "consolidations": 2
+    }
+  }
+}
